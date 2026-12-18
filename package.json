@@ -1,0 +1,14 @@
+{
+  "name": "hosting-true-cost",
+  "version": "1.0.0",
+  "description": "What a hosting plan really costs once the intro deal ends: checkout price, renewals, domain and real average per month.",
+  "main": "src/true-cost.js",
+  "files": ["src", "widget/hostloupe-cost.js"],
+  "scripts": { "test": "node --test", "build": "node build.js" },
+  "keywords": ["hosting", "web hosting", "renewal price", "pricing", "calculator", "domain", "tco"],
+  "homepage": "https://hostloupe.com/",
+  "repository": { "type": "git", "url": "https://github.com/hostloupe/hosting-true-cost.git" },
+  "bugs": { "url": "https://github.com/hostloupe/hosting-true-cost/issues" },
+  "author": "Hostloupe (https://hostloupe.com/)",
+  "license": "MIT"
+}
